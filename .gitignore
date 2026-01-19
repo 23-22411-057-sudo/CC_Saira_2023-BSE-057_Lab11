@@ -3,3 +3,7 @@
 *.tfstate.*
 *.tfvars
 *.pem
+.terraform/
+awscliv2.zip
+aws/
+
